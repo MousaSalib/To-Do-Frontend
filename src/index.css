@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+body {
+  @apply font-sans;
+}
+
+@keyframes starsMove {
+  0% { background-position: 0 0; }
+  100% { background-position: -1000px -1000px; }
+}
+
+@layer utilities {
+  .animate-stars {
+    animation: starsMove 60s linear infinite;
+  }
+}
+
+@layer utilities {
+  .animate-stars-slow {
+    animation: starsMove 120s linear infinite;
+  }
+}
